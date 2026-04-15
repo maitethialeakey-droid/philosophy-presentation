@@ -1,0 +1,156 @@
+{
+  "project_info": {
+    "title": "The Value of Philosophy in Everyday Life",
+    "created": 1776282241.7948675,
+    "last_updated": 1776282449.9720287,
+    "total_slides": 12
+  },
+  "slides": [
+    {
+      "id": "slide_1_intro",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "slide_2_critical_thinking",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "slide_3_decision_making",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "slide_4_resilience_logic",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "slide_5_communication_ethics",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "slide_6_discipline_openmindedness",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "slide_7_problem_solving_humility",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "slide_8_leadership_emotions",
+      "state": "edited",
+      "pageNum": 8
+    },
+    {
+      "id": "slide_9_justice_responsibility",
+      "state": "edited",
+      "pageNum": 9
+    },
+    {
+      "id": "slide_10_growth_purpose",
+      "state": "edited",
+      "pageNum": 10
+    },
+    {
+      "id": "slide_11_independent_thinking_values",
+      "state": "edited",
+      "pageNum": 11
+    },
+    {
+      "id": "slide_12_conclusion",
+      "state": "edited",
+      "pageNum": 12
+    }
+  ],
+  "outline": [
+    {
+      "id": "slide_1_intro",
+      "title": "The Value of Philosophy in Everyday Life",
+      "summary": "Introduction to philosophy as a practical tool for daily living.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_2_critical_thinking",
+      "title": "Enhancing Critical Thinking and Self-Awareness",
+      "summary": "Discusses how philosophy improves critical thinking and self-awareness.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_3_decision_making",
+      "title": "Better Decision Making and Curiosity",
+      "summary": "Explores the role of philosophy in decision making and fostering curiosity.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_4_resilience_logic",
+      "title": "Resilience and Logical Reasoning",
+      "summary": "Covers how philosophy helps cope with challenges and strengthens logical reasoning.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_5_communication_ethics",
+      "title": "Communication and Ethical Reasoning",
+      "summary": "Discusses the impact of philosophy on communication, relationships, and ethical reasoning.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_6_discipline_openmindedness",
+      "title": "Disciplined Thinking and Open-Mindedness",
+      "summary": "Explores how philosophy promotes disciplined thinking and open-mindedness.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_7_problem_solving_humility",
+      "title": "Problem-Solving and Intellectual Humility",
+      "summary": "Discusses the development of problem-solving skills and intellectual humility.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_8_leadership_emotions",
+      "title": "Leadership and Emotional Management",
+      "summary": "Covers the enhancement of leadership skills and emotional management through philosophy.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_9_justice_responsibility",
+      "title": "Justice, Fairness, and Responsibility",
+      "summary": "Explores the promotion of justice, fairness, and personal responsibility.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_10_growth_purpose",
+      "title": "Personal Growth and Purpose",
+      "summary": "Discusses how philosophy supports personal growth and provides meaning and purpose.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_11_independent_thinking_values",
+      "title": "Independent Thinking and Value Systems",
+      "summary": "Covers the encouragement of independent thinking and building a strong value system.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    },
+    {
+      "id": "slide_12_conclusion",
+      "title": "Conclusion: Philosophy as a Way of Life",
+      "summary": "Final thoughts on philosophy as a practical and essential part of a well-lived life.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    }
+  ]
+}

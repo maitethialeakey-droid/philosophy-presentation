@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400&display=swap" rel="stylesheet">
+    <style>
+        /* remove default body margin so the slide sits 1px higher than before */
+        body { margin: 0; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #0F172A;
+            font-family: 'Inter', sans-serif;
+            color: #CBD5E1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            /* shift up by 1px so the lowest element is strictly < 720px */
+            margin-top: -1px;
+        }
+        .header {
+            width: 100%;
+            padding-top: 60px; /* DO NOT change this */
+            text-align: center;
+            margin-bottom: 40px; /* reduced from 60 to save vertical space */
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: #F8FAFC;
+            margin: 0;
+        }
+        .content-grid {
+            display: flex;
+            width: 1100px;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .column {
+            width: 500px;
+        }
+        .divider {
+            width: 1px;
+            height: 400px;
+            background-color: #D97706;
+            opacity: 0.5;
+        }
+        .point-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            color: #D97706;
+            margin-bottom: 24px;
+            font-weight: 700;
+        }
+        .point-text {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #CBD5E1;
+        }
+        .footer-decoration {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #D97706 0%, #0F172A 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h2>Critical Thinking &amp; Self-Awareness</h2>
+        </div>
+        <div class="content-grid">
+            <div class="column">
+                <div class="point-title">Improves Critical Thinking</div>
+                <p class="point-text">Philosophy encourages us to question ideas instead of accepting them blindly. It helps us analyze information and think deeply before making conclusions, fostering a more discerning mind in an age of information overload.</p>
+            </div>
+            <div class="divider"></div>
+            <div class="column">
+                <div class="point-title">Improves Self-Awareness</div>
+                <p class="point-text">It helps individuals reflect on their thoughts, actions, and beliefs, leading to a better understanding of themselves. This introspection is the foundation for personal growth and authentic living.</p>
+            </div>
+        </div>
+        <div class="footer-decoration"></div>
+    </div>
+</body>
+</html>

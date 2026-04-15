@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; }
+        .slide-container {
+            width: 1280px;
+            min-height: 720px;
+            background-color: #0F172A;
+            font-family: 'Inter', sans-serif;
+            color: #CBD5E1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: -1px;
+        }
+        .header {
+            width: 100%;
+            padding-top: 60px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: #F8FAFC;
+            margin: 0;
+        }
+        .content-grid {
+            display: flex;
+            width: 1100px;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .column {
+            width: 500px;
+        }
+        .divider {
+            width: 1px;
+            height: 400px;
+            background-color: #D97706;
+            opacity: 0.5;
+        }
+        .point-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            color: #D97706;
+            margin-bottom: 24px;
+            font-weight: 700;
+        }
+        .point-text {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #CBD5E1;
+        }
+        .footer-decoration {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #D97706 0%, #0F172A 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="header">
+            <h2>Personal Growth &amp; Purpose</h2>
+        </div>
+        <div class="content-grid">
+            <div class="column">
+                <div class="point-title">Supports Personal Growth</div>
+                <p class="point-text">Philosophy challenges individuals to improve themselves and develop better habits. By questioning our assumptions and striving for virtue, we embark on a continuous journey of self-mastery and refinement.</p>
+            </div>
+            <div class="divider"></div>
+            <div class="column">
+                <div class="point-title">Provides Meaning and Purpose</div>
+                <p class="point-text">It helps answer important life questions such as "Why am I here?" and "What is a good life?" This search for meaning provides a stable foundation for navigating the complexities of modern existence.</p>
+            </div>
+        </div>
+        <div class="footer-decoration"></div>
+    </div>
+</body>
+</html>
